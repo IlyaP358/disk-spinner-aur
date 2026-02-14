@@ -1,1 +1,6 @@
-/target
+/src
+/pkg
+/disk-spinner
+/*.pkg.tar.zst
+/*.pkg.tar.xz
+/*_*.log
